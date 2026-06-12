@@ -1,0 +1,6 @@
+{
+  "name": "Circuit Design Tutor",
+  "description": "An interactive AI-powered educational tutor for circuit design and electronics, featuring step-by-step math analysis, schematic drawing generator, SPICE export, component parameters database, and practice quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
